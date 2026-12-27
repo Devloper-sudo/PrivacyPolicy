@@ -49,19 +49,63 @@ h2{scroll-margin-top:18px}
 <a href="mailto:reign.developer@gmail.com">reign.developer@gmail.com</a>
 </header>
 <nav aria-label="Policy sections">
-<a href="#common">All apps</a><a href="#editions">Mobile Tracker</a><a href="#location">Location</a><a href="#ads">Unity Ads</a><a href="#delete">Delete data</a><a href="#rights">Contact</a>
+<a href="#common">Permissions</a>
+<a href="#notes">Notes &amp; backups</a>
+<a href="#billing">Subscriptions</a>
+<a href="#advertising">Ads &amp; choices</a>
+<a href="#retention">Delete data</a>
+<a href="#editions">Mobile Tracker</a>
+<a href="#location">Location</a>
+<a href="#delete">Delete Tracker account</a>
+<a href="#rights">Contact</a>
 </nav>
 <h2 class="major" id="common"><span class="kicker">All CodeEr apps</span>Permissions and services</h2>
 <p>Check the app name and the feature you are using. You can change permissions in Android Settings → Apps → select the app → Permissions. Denying a permission may prevent the related feature from working.</p>
 <ul>
-<li><strong>Microphone and camera.</strong> Apps with recording features may request microphone access for audio and camera access for video. Recordings are saved on your device. If you choose to share a file, the receiving service handles its own copy.</li>
+<li><strong>Microphone and camera.</strong> Apps with recording features may request microphone access for audio and camera access for photos or video. Recordings are saved on your device. If you choose to share a file, the receiving service handles its own copy.</li>
 <li><strong>Files and storage.</strong> Apps with file features may request access to open or save files on your device. Files saved outside app storage may remain after uninstalling. You can remove them with your file manager.</li>
 <li><strong>Accounts.</strong> Apps with sign-in may use account details to authenticate you. For help deleting an account, email <a href="mailto:reign.developer@gmail.com?subject=Account%20deletion">reign.developer@gmail.com</a> with the app name and sign-in email. We may request verification. Mobile Tracker users can also follow the <a href="#delete">in-app steps below</a>.</li>
 </ul>
-<h2>Service providers and diagnostics</h2>
+<h2 id="notes">Notes, folders and attachments</h2>
+<p>Apps with a local notebook use the text you enter, folder names, reminders, photos you select or take, and audio you record to save, organize and display your notes on your device. Archiving a note keeps it available for search and restore. To remove it, use Delete.</p>
+<p>When you share a note or export an image, the destination you choose receives a copy. If you put a note on a widget, wallpaper or notification, someone who can see that screen may be able to read it.</p>
+<h3>Locked notes and backups</h3>
+<p>Where App Lock is available, Android can verify your identity with biometrics or your device credential. A lock limits access inside the app. It does not protect copies you export.</p>
+<div class="edition"><strong>Before exporting a private backup</strong>
+<p>Private exports can include locked notes and photos in an unencrypted file. Anyone with access to that file may be able to read it. Save it in a trusted location. If you choose cloud storage, that provider handles the copy. Restore reads the backup you select.</p></div>
+<h2 id="accounts">Sign-in and authentication</h2>
+<p>Apps that use Google Sign-In and Firebase Authentication rely on Google and Firebase to verify your identity and keep you signed in. They process an account ID, email, sign-in tokens and available profile details. Firebase also uses IP addresses and device or browser information to protect accounts. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and retention information</a>.</p>
+<h2 id="billing">Google Play purchases and RevenueCat</h2>
+<p>Google Play handles payment for purchases made through Google Play Billing. Apps that use RevenueCat send an app user ID and purchase information to RevenueCat to verify transactions, restore purchases and determine which features you can use. This information can include purchase history, product IDs, transaction details, purchase tokens and subscription status. RevenueCat may infer your country from your IP address.</p>
+<p>See <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a> and <a href="https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety">Android data disclosures</a>. To cancel a subscription, use <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>. Uninstalling the app or deleting an account does not cancel billing.</p>
+<h2>Analytics and crash reports</h2>
+<p>Where usage analytics are enabled, the app or its analytics provider may process events such as feature use, session duration and app version to understand which features people use and where problems occur.</p>
 <p>Depending on the app, service providers help run features, process purchases, display ads or diagnose errors. When an error occurs, diagnostic services may receive your IP address, device model, operating system, app configuration, time of use and crash details to investigate reliability problems. See <a href="https://policies.google.com/privacy">Google Play services and Google privacy practices</a>.</p>
+<h2 class="major" id="advertising"><span class="kicker">Apps and versions with advertising</span>Advertising and privacy choices</h2>
+<p>This section applies when advertising services run in your version of the app. An app that does not include or run these services does not send data through them.</p>
+<h3>Unity LevelPlay and Unity Ads</h3>
+<p>Where enabled, Unity LevelPlay manages ad requests and selects an ad provider. Unity Ads delivers ads. These services may use your IP address to estimate your general location even if you have turned off GPS access.</p>
+<ul>
+<li><a href="https://docs.unity.com/en-us/grow/levelplay/platform/legal-resources/google-data-safety-questionnaire">LevelPlay</a> reports collecting and sharing approximate location, device identifiers and ad interactions such as views and taps. It also collects diagnostic information.</li>
+<li><a href="https://docs.unity.com/en-us/ads-android/4.22.0/privacy/developer-consent/disclosures/google-data-safety">Unity Ads</a> also reports processing and sharing user identifiers, app activity, purchase history and diagnostics. Device identifiers can include the Android advertising ID where available.</li>
+</ul>
+<p>Unity and its advertising partners use this information to deliver and measure ads, support personalization where permitted, analyze performance, prevent fraud and keep services secure. The information processed depends on the SDK version, settings and applicable privacy choices.</p>
+<h3>Google AdMob</h3>
 <p>Apps or earlier versions that use Google AdMob may share device identifiers, IP-derived approximate location, ad interactions and diagnostic information with Google for advertising, measurement and fraud prevention. See <a href="https://policies.google.com/technologies/ads">Google advertising practices</a>.</p>
-<p><strong>Cookies and external links.</strong> Embedded web services and external sites may use cookies or similar storage. Browser controls can limit cookies, which may affect features. External sites have their own privacy policies.</p>
+<h3>Consent and opt-out</h3>
+<p>Reading this page or buying a subscription does not grant advertising consent. Where consent is required, you can decline or later withdraw it. Depending on your region, you may also have the right to opt out of targeted advertising or certain sharing of personal data.</p>
+<p>Use the privacy controls offered in your app or ad, or <a href="#rights">contact us</a> with the app name and your request. For choices about Unity’s use of information, see <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy notice for app users</a>. Changing Android advertising settings may limit identifier use without stopping all ads.</p>
+<h3>Cookies and external links</h3><p> Embedded web services and external sites may use cookies or similar storage. Browser controls can limit cookies, which may affect features. External sites have their own privacy policies.</p>
+<h2 class="major" id="retention"><span class="kicker">All CodeEr apps</span>How long data stays and how to delete it</h2>
+<ul>
+<li><strong>On your device.</strong> Local content stays until you delete it or clear the app’s storage. Clearing storage removes all app-local data, including notes you may want to keep. We cannot recover content stored only on your device.</li>
+<li><strong>Exports and backups.</strong> Delete these separately from the folder, cloud service or trash where they are stored. Removing the original does not erase copies already shared or exported.</li>
+<li><strong>Online accounts.</strong> Use the account deletion option in the app where available, or <a href="mailto:reign.developer@gmail.com?subject=Account%20deletion">request deletion by email</a> with the app name and sign-in email. We may verify ownership. Signing out or uninstalling leaves the online account in place. For Mobile Tracker, follow the <a href="#delete">edition-specific steps</a>.</li>
+<li><strong>Service records.</strong> Providers retain diagnostic, advertising and account records according to their retention policies. Google Play and RevenueCat may retain transaction records for purchase verification, disputes and legal obligations. <a href="#rights">Contact us</a> to request deletion of records associated with your account.</li>
+</ul>
+<h3>Protecting your information</h3>
+<p>For local features, Android limits access to files in app-private storage. Files you export are subject to the protections of the destination you choose. Use a device lock and protect backup files separately. Never send passwords, one-time codes or private notes when requesting help.</p>
+<p><a href="#top">Back to top ↑</a></p>
 <h2 id="editions" class="major"><span class="kicker">Find My Device (IMEI Tracker)</span>Mobile Tracker editions</h2>
 <p>The following details through Security apply to Mobile Tracker and Mobile Tracker Pro. Check the package name in the Google Play link to identify your edition.</p>
 <p>Both apps let you register device details locally and view a map on the phone you are using. Entering an IMEI does not connect to another phone or retrieve its location.</p>
@@ -110,7 +154,7 @@ h2{scroll-margin-top:18px}
 <p>We use Android’s app-private storage and Google authentication. The app excludes its profile and device-list preferences from Android cloud backup. Local records are not separately encrypted by the app. Protect your phone with a screen lock. No storage or transmission method can guarantee complete security.</p>
 
 <h2 class="major" id="refunds"><span class="kicker">All CodeEr apps</span>Purchases and refunds</h2>
-<p>Purchases do not guarantee that a missing device will be located or recovered. Refund eligibility depends on the applicable purchase terms, store policies and consumer rights. For Google Play purchases, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play refund instructions</a>. You may also contact us about a purchase.</p>
+<p>For Mobile Tracker, purchases do not guarantee that a missing device will be located or recovered. Refund eligibility depends on the applicable purchase terms, store policies and consumer rights. For Google Play purchases, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play refund instructions</a>. You may also contact us about a purchase.</p>
 <h2>Children’s privacy</h2>
 <p>Our apps are not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child provided personal information without appropriate permission, contact us so we can investigate and address deletion.</p>
 
