@@ -37,33 +37,56 @@ h2{scroll-margin-top:18px}
 .kicker{display:block;text-transform:uppercase;font-size:.77rem;color:#006578;letter-spacing:.1em;margin-bottom:8px}
 @media(max-width:540px){body{padding:0}main{border-radius:0}}
 @media print{nav{display:none}body,main,header{background:white;padding:0;color:black;box-shadow:none}header *{color:black!important}h2{break-after:avoid}}
+nav a:focus-visible,a:focus-visible{outline-offset:3px}
+h2:target{border-left:4px solid #00899a;padding-left:.7rem}
+@media print{nav{display:none}a{color:inherit}}
 </style>
+<link rel="canonical" href="https://devloper-sudo.github.io/PrivacyPolicy/">
+<!-- Maintenance: Before releasing an app or changing an SDK, check permissions, recipients, retention, deletion, age range and store declarations. Update only affected sections, the revision date and bundled copies. Keep legacy fragment IDs. -->
 </head>
 <body>
 <main>
 <header id="top">
-<strong>CodeEr &nbsp; / &nbsp; Android apps</strong>
+<strong>CodeEr &nbsp; / &nbsp; Android &amp; iOS</strong>
 <h1>Privacy Policy</h1>
-<small>Updated 27 December 2026</small>
+<small>Updated 1 January 2027</small>
 <p>This policy covers apps published by CodeEr. The developer is Abhishek Saxena (Reign Developer). Each section applies only to apps and versions that use the features described.</p>
 <a href="mailto:reign.developer@gmail.com">reign.developer@gmail.com</a>
 </header>
 <nav aria-label="Policy sections">
-<a href="#common">All apps</a><a href="#editions">Mobile Tracker</a><a href="#location">Location</a><a href="#ads">Unity Ads</a><a href="#delete">Delete data</a><a href="#rights">Contact</a>
+<a href="#common">Overview</a><a href="#local">Local data</a><a href="#voice">Voice</a><a href="#providers">Services</a><a href="#remove">Delete data</a><a href="#editions">Device records</a><a href="#location">Location</a><a href="#ads">Ads</a><a href="#delete">Delete tracker account</a><a href="#rights">Contact</a>
 </nav>
-<h2 class="major" id="common"><span class="kicker">All CodeEr apps</span>Permissions and services</h2>
-<p>Check the app name and the feature you are using. You can change permissions in Android Settings → Apps → select the app → Permissions. Denying a permission may prevent the related feature from working.</p>
+<h2 class="major" id="common"><span class="kicker">How to use this policy</span>Which features do you use?</h2>
+<p>This is one policy for CodeEr apps that link here. Use the sections for the features in your installed version. Some services, such as diagnostics, can run automatically when included. The device registration and mapping details below apply only to the identified editions.</p>
+<div class="edition" id="wishgarden"><strong>For example, if you use WishGarden</strong> (Android <code>com.reign.wishgarden</code>), see local data, voice, reminders, sharing and backups. The version described here works without a CodeEr account and has no CodeEr cloud sync, ad network, analytics SDK or subscription service. The tracker’s map, sign-in and billing features do not apply.</div>
+<h2 id="local">Writing, preferences and progress</h2>
+<p>Journal and goal features save what you enter so you can edit it, resume a session and review progress. This can include personal notes, wishes, affirmations, draft text, gratitude entries, mood selections, practice history and repetition counts. Personalization and game features can save language, voice and reminder settings, companion names, appearance choices, garden progress and high scores.</p>
+<p>WishGarden stores these records in its local app storage. We cannot read them remotely from your device. Using speech, sharing, backups or contacting support may create separate copies as described below.</p>
+<h2 id="voice">Dictation and spoken playback</h2>
+<p><strong>Speaking instead of typing.</strong> If you start dictation, the app requests microphone access as needed and uses the device’s speech recognition service to turn your voice into text. WishGarden does not save raw dictation audio. The recognized words can become part of your draft or saved entry. You can type instead.</p>
+<p><strong>Listening to text.</strong> When you choose playback, the app passes the selected text, which can include private journal entries, affirmations or quotes, to the device’s text-to-speech engine to read aloud.</p>
+<p>Depending on the device, language, voice and settings, Apple, Google or another installed speech provider may process audio or text on its servers. An offline preference may still allow network fallback. The provider controls its processing and retention. If you want to avoid sending sensitive content to a speech service, use manual entry and skip playback. See <a href="https://www.apple.com/legal/privacy/">Apple privacy information</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a> or check your chosen provider.</p>
+<h2 id="permissions">Permissions, media and reminders</h2>
+<p>On Android, open Settings → Apps → choose the app → Permissions. On iOS, check Settings → Privacy &amp; Security or the app’s settings. You can revoke access. The feature that needs it may stop working.</p>
 <ul>
-<li><strong>Microphone and camera.</strong> Apps with recording features may request microphone access for audio and camera access for video. Recordings are saved on your device. If you choose to share a file, the receiving service handles its own copy.</li>
-<li><strong>Files and storage.</strong> Apps with file features may request access to open or save files on your device. Files saved outside app storage may remain after uninstalling. You can remove them with your file manager.</li>
-<li><strong>Accounts.</strong> Apps with sign-in may use account details to authenticate you. For help deleting an account, email <a href="mailto:reign.developer@gmail.com?subject=Account%20deletion">reign.developer@gmail.com</a> with the app name and sign-in email. We may request verification. Mobile Tracker users can also follow the <a href="#delete">in-app steps below</a>.</li>
+<li><strong>Camera and recording.</strong> Media capture features use the camera for images or video and the microphone for sound. Recordings you create are saved on your device. The dictation behavior above is separate.</li>
+<li><strong>Files.</strong> Apps with file tools can request access to open or save selected files. Exported files can remain after uninstalling. Remove those copies in your file manager or storage service.</li>
+<li><strong>Reminders.</strong> WishGarden stores your chosen times and schedules optional notifications locally. Android can restore schedules after a restart. Lock screen previews can reveal reminder content. Adjust previews or disable alerts in system notification settings, or turn off reminders in the app.</li>
 </ul>
-<h2>Service providers and diagnostics</h2>
+<h2 id="sharing">Sharing, clipboard and backups</h2>
+<p>Using Share sends the text, image or file you choose to the receiving app or service. Copy places content on the system clipboard, which may be available to other apps or synced devices depending on system settings. The recipient controls its copy. Review private information before sharing.</p>
+<p>Android backup, device transfers and iCloud or computer backups may include local app records, depending on the app, platform and your settings. Android backup is enabled for WishGarden. A restore can bring back earlier records. Check system backup settings for available controls. Specific backup exclusions for device records are described below.</p>
+<h2 id="providers">Accounts, service providers and diagnostics</h2>
+<p>Where sign-in is offered, account details and authentication tokens allow you to sign in and maintain your session. For account removal, see <a href="#remove">deletion options</a>. Apps with billing may use the store and a subscription provider to validate purchases and unlock paid features.</p>
 <p>Depending on the app, service providers help run features, process purchases, display ads or diagnose errors. When an error occurs, diagnostic services may receive your IP address, device model, operating system, app configuration, time of use and crash details to investigate reliability problems. See <a href="https://policies.google.com/privacy">Google Play services and Google privacy practices</a>.</p>
 <p>Apps or earlier versions that use Google AdMob may share device identifiers, IP-derived approximate location, ad interactions and diagnostic information with Google for advertising, measurement and fraud prevention. See <a href="https://policies.google.com/technologies/ads">Google advertising practices</a>.</p>
 <p><strong>Cookies and external links.</strong> Embedded web services and external sites may use cookies or similar storage. Browser controls can limit cookies, which may affect features. External sites have their own privacy policies.</p>
-<h2 id="editions" class="major"><span class="kicker">Find My Device (IMEI Tracker)</span>Mobile Tracker editions</h2>
-<p>The following details through Security apply to Mobile Tracker and Mobile Tracker Pro. Check the package name in the Google Play link to identify your edition.</p>
+<h2 id="remove" class="major"><span class="kicker">Your choices</span>Retention and deletion</h2>
+<p><strong>On your phone.</strong> Local content stays until you delete it or clear the app’s data. Use the relevant entry’s delete action for individual wishes or journal entries. Archiving only hides an entry from active lists. To remove all local app data, use Clear storage in Android app settings or Delete App on iOS. Offloading an iOS app keeps its documents and data. Save anything you need first.</p>
+<p><strong>Accounts and other copies.</strong> Removing an app does not automatically delete an online account, cancel billing, or erase backups and copies you shared. Use the app’s account removal option or <a href="mailto:reign.developer@gmail.com?subject=Account%20deletion">request account deletion by email</a> with the app name and sign-in email. We may verify ownership. See <a href="#delete">device account instructions</a> for records that require separate removal.</p>
+<p><strong>Security.</strong> Protect your device and backups with access controls. Anyone with access to an unlocked app may see your content. No storage or transmission method is completely secure.</p>
+<h2 id="editions" class="major"><span class="kicker">Find My Device (IMEI Tracker)</span>Device registration and maps</h2>
+<p>The following details through Device record security apply to Mobile Tracker and Mobile Tracker Pro. Check the package name in the Google Play link to identify your edition.</p>
 <p>Both apps let you register device details locally and view a map on the phone you are using. Entering an IMEI does not connect to another phone or retrieve its location.</p>
 <div class="edition"><strong>Mobile Tracker · Free</strong><br>
 <code>com.swae.porpl.cdrue.imei</code>
@@ -97,7 +120,7 @@ h2{scroll-margin-top:18px}
 <p><a href="https://docs.unity.com/en-us/grow/levelplay/platform/legal-resources/google-data-safety-questionnaire">LevelPlay</a> reports collecting and sharing approximate location, device identifiers and ad interactions, and collecting diagnostics. <a href="https://docs.unity.com/en-us/ads-android/4.22.0/privacy/developer-consent/disclosures/google-data-safety">Unity Ads</a> also lists collection and sharing of user identifiers, purchase history, app usage and diagnostics. These are provider disclosures for active software. The app does not forward RevenueCat purchase records to Unity.</p>
 <p>Reading this policy or accepting purchase terms does not give advertising consent. This version has no live ad consent prompt. Where consent is required, you can decline or withdraw it without losing core functions. For privacy requests, contact us or use the choices in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s Game Player and App User Privacy Policy</a>, which covers Unity advertising services. See also the <a href="https://unity.com/legal/privacy-policy">Unity privacy hub</a>.</p>
 
-<h2 id="delete">Retention and deletion</h2>
+<h2 id="delete">Delete a device record or tracker account</h2>
 <ol>
 <li><strong>Remove a device.</strong> In Devices, select the delete icon and confirm. This removes the list entry. The latest device details may still be in profile settings.</li>
 <li><strong>Delete your app account.</strong> Open Settings → Delete Account and confirm. Google may ask you to sign in again. Successful deletion removes the Firebase account for that edition, signs you out and clears local profile settings. Your Google account remains. If you cannot access the app, email us with the edition and the email used to sign in to request deletion.</li>
@@ -106,17 +129,17 @@ h2{scroll-margin-top:18px}
 </ol>
 <p>Local records remain until removed or cleared. Firebase keeps logged IP addresses for a few weeks and says it removes other authentication data from live and backup systems within 180 days after account deletion. Providers manage their own operational records under their retention policies. Contact us about related records that require separate action.</p>
 
-<h2>Security</h2>
+<h2>Device record security</h2>
 <p>We use Android’s app-private storage and Google authentication. The app excludes its profile and device-list preferences from Android cloud backup. Local records are not separately encrypted by the app. Protect your phone with a screen lock. No storage or transmission method can guarantee complete security.</p>
 
 <h2 class="major" id="refunds"><span class="kicker">All CodeEr apps</span>Purchases and refunds</h2>
-<p>Purchases do not guarantee that a missing device will be located or recovered. Refund eligibility depends on the applicable purchase terms, store policies and consumer rights. For Google Play purchases, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play refund instructions</a>. You may also contact us about a purchase.</p>
+<p>For tracking features, purchases do not guarantee that a missing device will be located or recovered. Refund eligibility depends on the applicable purchase terms, store policies and consumer rights. For Google Play purchases, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play refund instructions</a>. For Apple purchases, see <a href="https://reportaproblem.apple.com/">Apple’s refund options</a>. You may also contact us about a purchase.</p>
 <h2>Children’s privacy</h2>
-<p>Our apps are not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child provided personal information without appropriate permission, contact us so we can investigate and address deletion.</p>
+<p>WishGarden is intended for ages 16 and older. Check the age guidance for your app. Where local rules require parental permission, a parent or guardian should review the app and its data practices before use. Our apps are not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child provided personal information without appropriate permission, contact us so we can investigate and address deletion.</p>
 
 <h2 id="rights">Your rights and contact</h2>
 <p>Depending on where you live, you may request access, correction, deletion or a copy of your data, object to or restrict processing, withdraw consent, opt out of certain sharing or targeted advertising, or complain to a privacy authority.</p>
-<p>Email Abhishek Saxena at <a href="mailto:reign.developer@gmail.com">reign.developer@gmail.com</a>. We use your email address and message to respond and may need to verify your identity. Do not send passwords, sign-in codes, IMEIs or precise locations. We cannot retrieve records stored only on your phone.</p>
+<p>Email Abhishek Saxena at <a href="mailto:reign.developer@gmail.com">reign.developer@gmail.com</a>. We use your email address and message to respond and may need to verify your identity. We keep support messages as needed to handle your request, resolve disputes or meet legal obligations. You can ask us to delete correspondence. Do not send private journal entries, passwords, sign-in codes, IMEIs or precise locations. We cannot retrieve records stored only on your phone.</p>
 
 <h2>Changes to this policy</h2>
 <p>We will update this page and the date above when our practices change and provide additional notice or request consent where required.</p>
